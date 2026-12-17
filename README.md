@@ -1,169 +1,190 @@
 
-<!-- ======================================================= -->
-<!--              MANTHRI SAI KIRAN - PROFILE                -->
-<!-- ======================================================= -->
+<!-- ====================================================== -->
+<!--           MANTHRI SAI KIRAN - GITHUB PROFILE           -->
+<!-- ====================================================== -->
 
 <div align="center">
 
-# Hi, I'm Manthri Sai Kiran
+<!-- ANIMATED HEADER -->
 
-### Full-Stack Developer | Software Engineer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:1D4ED8,100:38BDF8&height=230&section=header&text=MANTHRI%20SAI%20KIRAN&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=20&descAlignY=58&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Frontend+Developer;Python+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Solutions" alt="Typing SVG" />
+<!-- ANIMATED INTRODUCTION -->
 
-<p>
-  <a href="https://github.com/Manthrisaikiran">
-    <img src="https://komarev.com/ghpvc/?username=Manthrisaikiran&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views"/>
-  </a>
-  <a href="https://github.com/Manthrisaikiran?tab=followers">
-    <img src="https://img.shields.io/github/followers/Manthrisaikiran?style=for-the-badge&color=blue&label=Followers" alt="Followers"/>
-  </a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hello%2C+Welcome+To+My+GitHub+Profile!;Full+Stack+Developer;Python+%7C+Django+Developer;Frontend+%26+Backend+Development;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Solutions" alt="Typing SVG"/>
 
-<p>
-  <a href="https://github.com/Manthrisaikiran">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+<br/>
+
+<!-- PROFILE VISITORS -->
+
+<img src="https://komarev.com/ghpvc/?username=Manthrisaikiran&label=PROFILE+VISITORS&color=2563EB&style=for-the-badge" alt="Profile Visitors"/>
+
+<br/><br/>
+
+<!-- SOCIAL LINKS -->
+
+<a href="https://github.com/Manthrisaikiran">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## About Me
+<!-- ABOUT ME -->
 
-I'm a passionate Full-Stack Developer interested in building modern, responsive, and user-friendly web applications.
+<h2 align="center">👨‍💻 ABOUT ME</h2>
 
-- Developing practical software applications.
-- Interested in frontend and backend development.
-- Exploring modern web technologies and frameworks.
-- Working on real-world development projects.
-- Continuously improving my problem-solving and coding skills.
+<p align="center">
+  Hello! I'm <b>Manthri Sai Kiran</b>, a passionate
+  <b>Full-Stack Developer</b> interested in designing and developing
+  modern, responsive, and dynamic web applications.
+</p>
 
-**My Goal:** To build scalable, efficient, and impactful digital solutions.
+<p align="center">
+  I enjoy combining creative frontend experiences with powerful
+  backend functionality to build meaningful digital solutions.
+</p>
+
+<br/>
+
+- 💻 Passionate about Full-Stack Web Development.
+- 🚀 Interested in Python and Django Framework.
+- 🎨 Creating modern interfaces using HTML, CSS and React.
+- ⚙️ Developing backend applications and REST APIs.
+- 🗄️ Interested in database design and management.
+- 🌱 Continuously learning and improving my technical skills.
+- 🤝 Open to learning, collaboration and development opportunities.
 
 ---
 
-## Technical Skills
+<!-- TECHNICAL SKILLS -->
 
-### Frontend Development
+<h2 align="center">🛠️ TECHNICAL SKILLS</h2>
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite" />
+<h3 align="center">Frontend Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite&theme=dark" />
 </p>
 
-### Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,flask" />
+<p align="center">
+  HTML5 • CSS3 • JavaScript • React • Vite
 </p>
 
-### Programming Languages
+<br/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,js,ts" />
+<h3 align="center">Backend Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,flask&theme=dark" />
 </p>
 
-### Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+<p align="center">
+  Python • Django • Flask
 </p>
 
-### Frameworks and Libraries
+<br/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,vite,flask" />
+<h3 align="center">Programming Languages</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js&theme=dark" />
 </p>
 
-### Developer Tools
+<p align="center">
+  Python • JavaScript
+</p>
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman" />
+<br/>
+
+<h3 align="center">Frameworks & Libraries</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=django,react,vite,flask&theme=dark" />
+</p>
+
+<p align="center">
+  Django • React • Vite • Flask
+</p>
+
+<br/>
+
+<h3 align="center">Databases</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" />
+</p>
+
+<p align="center">
+  MySQL • MongoDB
+</p>
+
+<br/>
+
+<h3 align="center">Developer Tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman&theme=dark" />
+</p>
+
+<p align="center">
+  Git • GitHub • VS Code • Figma • Postman
 </p>
 
 ---
 
-## Featured Projects
+<!-- WHAT I DO -->
+
+<h2 align="center">💡 WHAT I DO</h2>
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### Python Full Stack
+<h3 align="center">🎨 Frontend Development</h3>
 
-Python development project.
-
-**Focus:** Python development.
-
-[View Repository](https://github.com/Manthrisaikiran/python_full_stack)
+<p align="center">
+Creating visually appealing, responsive, and user-friendly interfaces with modern web technologies.
+</p>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### Digital Marketing Agency
+<h3 align="center">⚙️ Backend Development</h3>
 
-Digital marketing agency website.
-
-**Focus:** Web development.
-
-[View Repository](https://github.com/Manthrisaikiran/Digital-Marketing-Agency)
+<p align="center">
+Building server-side applications, business logic, authentication, and API functionality using Python and Django.
+</p>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### Gender Justice
+<h3 align="center">🗄️ Database Management</h3>
 
-Website focused on gender equality and justice.
-
-**Focus:** Web development.
-
-[View Repository](https://github.com/Manthrisaikiran/Gender-Justice)
+<p align="center">
+Working with databases to store, organize, manage, and retrieve application information.
+</p>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### Smart Bill Generator
+<h3 align="center">🚀 Continuous Learning</h3>
 
-Python-based billing application.
-
-**Focus:** Python development.
-
-[View Repository](https://github.com/Manthrisaikiran/Smart-Bill-Generator)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### Flask Todo
-
-Task management application.
-
-**Focus:** Flask and Python.
-
-[View Repository](https://github.com/Manthrisaikiran/flask-todo)
-
-</td>
-<td width="50%">
-
-### AjarkWeb
-
-Company website development project.
-
-**Focus:** Frontend development.
-
-[View Repository](https://github.com/Manthrisaikiran/AjarkWeb)
+<p align="center">
+Exploring modern technologies, improving coding practices, and developing practical solutions.
+</p>
 
 </td>
 </tr>
@@ -171,52 +192,76 @@ Company website development project.
 
 ---
 
-## GitHub Statistics
+<!-- CURRENT FOCUS -->
+
+<h2 align="center">🎯 CURRENT FOCUS</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Manthrisaikiran&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://streak-stats.demolab.com?user=Manthrisaikiran&theme=tokyonight&hide_border=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manthrisaikiran&layout=compact&theme=tokyonight&hide_border=true" />
+| Area | Focus |
+|:---|:---|
+| Frontend | React & JavaScript |
+| Backend | Python & Django |
+| Web Development | Full-Stack Applications |
+| Database | MySQL & MongoDB |
+| API Development | REST API Integration |
+| Tools | Git, GitHub & VS Code |
 
 </div>
 
 ---
 
-## Contribution Activity
+<!-- DEVELOPER PHILOSOPHY -->
+
+<h2 align="center">💭 MY DEVELOPER PHILOSOPHY</h2>
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Manthrisaikiran&theme=tokyo-night&hide_border=true)](https://github.com/Manthrisaikiran)
+### "Great software is built with creativity, consistency, and continuous learning."
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Think+Creatively;Write+Clean+Code;Build+Meaningful+Solutions;Learn+Something+Every+Day;Keep+Growing+as+a+Developer" alt="Developer Philosophy"/>
 
 </div>
 
 ---
 
-## Let's Connect
+<!-- CONNECT WITH ME -->
+
+<h2 align="center">🌐 CONNECT WITH ME</h2>
+
+<p align="center">
+  I'm always interested in learning, collaborating, and connecting
+  with people who are passionate about technology and innovation.
+</p>
 
 <div align="center">
-
-I'm always interested in learning, collaborating, and building innovative projects.
 
 <a href="https://github.com/Manthrisaikiran">
-  <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <a href="mailto:YOUR_EMAIL">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail"/>
+<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
 
 <br/><br/>
 
-### "Building today. Innovating tomorrow."
+### Thanks for visiting my profile!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=120&section=footer" width="100%"/>
+**Code. Create. Innovate. Repeat.**
+
+</div>
+
+<!-- ANIMATED FOOTER -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1D4ED8,100:020617&height=130&section=footer" width="100%"/>
 
 </div>
